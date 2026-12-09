@@ -1,0 +1,518 @@
+{
+  "info": {
+    "_postman_id": "fb490030-2ab0-4f99-89ff-f61cb14dfb68",
+    "name": "Hotel -Managerment-API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51692064",
+    "_collection_link": "https://go.postman.co/collection/51692064-fb490030-2ab0-4f99-89ff-f61cb14dfb68?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "RoomController",
+      "item": [
+        {
+          "name": "create-new-room",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"roomNumber\": \"202\",\r\n    \"roomType\": \"Single\",\r\n    \"floor\": 1,\r\n    \"pricePerNight\": 50.00,\r\n    \"maxGuests\": 1\r\n  }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{hotel}}/room",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "room"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-all-room",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}/room",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "room"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-room-by-id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}",
+              "host": [
+                "{{hotel}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update-room-by-id",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"roomNumber\": \"1010\",\r\n  \"roomType\": \"Twin\",\r\n  \"floor\": 1,\r\n  \"pricePerNight\": 65.00,\r\n  \"maxGuests\": 2\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{hotel}}/room/3",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "room",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete-room-by-id",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}/room/4",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "room",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-avialible-room",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}/room/available?guests=2",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "room",
+                "available"
+              ],
+              "query": [
+                {
+                  "key": "guests",
+                  "value": "2"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-room-by-type",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}/room/type/Twin",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "room",
+                "type",
+                "Twin"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update-status-room",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"status\": \"Available\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{hotel}}/room/4/status",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "room",
+                "4",
+                "status"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-summary",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}/room/summary",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "room",
+                "summary"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "GuestsController",
+      "item": [
+        {
+          "name": "create-guests",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"fullName\": \"Sarah Johnson\",\r\n  \"passportOrIdNo\": \"987654322\",\r\n  \"nationality\": \"British\",\r\n  \"phone\": \"+44 7700 900123\",\r\n  \"email\": \"sarah.j@hotmail.co.uk\",\r\n  \"dateOfBirth\": \"2009-10-27\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{hotel}}/guests",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "guests"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-all-guests",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}/guests",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "guests"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-guest-by-Id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}/guests/1",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "guests",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update-guest-by-id",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"fullName\": \"John Smith\",\r\n  \"passportOrIdNo\": \"123456789\",\r\n  \"nationality\": \"American\",\r\n  \"phone\": \"+1 202 555 0199\",\r\n  \"email\": \"johnsmith.updated@outlook.com\",\r\n  \"dateOfBirth\": \"1985-11-03\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{hotel}}/guests/1",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "guests",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "remove-guest-by-id",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}/guests/1",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "guests",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-guest-by-name",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}/guests/search?name=Sok Dara",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "guests",
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "name",
+                  "value": "Sok Dara"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-by-nationality",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}/guests/nationality/cambodian",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "guests",
+                "nationality",
+                "cambodian"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update-guest-toVip",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}/guests/2/vip",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "guests",
+                "2",
+                "vip"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "HotelServiceController",
+      "item": [
+        {
+          "name": "create-hotelService",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"Chinese Food\",\r\n    \"category\": \"Food\",\r\n    \"price\": 18.50,\r\n    \"durationMinutes\": 30,\r\n    \"isActive\": true,\r\n    \"description\": \"Traditional steamed fish curry served with jasmine rice, fresh spring rolls, and tropical fruit.\"\r\n  }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{hotel}}/hotelService",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "hotelService"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-all-hotelService",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"In-Room Khmer Amok Dinner Set\",\r\n    \"category\": \"Food\",\r\n    \"price\": 18.50,\r\n    \"durationMinutes\": 30,\r\n    \"isActive\": true,\r\n    \"description\": \"Traditional steamed fish curry served with jasmine rice, fresh spring rolls, and tropical fruit.\"\r\n  }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{hotel}}/hotelService",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "hotelService"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-hotel-service-by-id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}/hotelServices/1",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "hotelServices",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update-hotelService",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Airport VIP Pickup & Drop-off\",\r\n  \"category\": \"Transport\",\r\n  \"price\": 30.00,\r\n  \"durationMinutes\": 60,\r\n  \"isActive\": true,\r\n  \"description\": \"Updated private luxury SUV transfer to and from Phnom Penh International Airport with complimentary bottled water.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{hotel}}/hotelService/1",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "hotelService",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "remove-hotelService-by-Id",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}/hotelServices/2",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "hotelServices",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get-active-hotelService",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{hotel}}/hotelServices/active",
+              "host": [
+                "{{hotel}}"
+              ],
+              "path": [
+                "hotelServices",
+                "active"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
